@@ -6,7 +6,7 @@ body {
 }
 
 .app {
-  background-color: #f8f8f8;
+  background-color: hsl(0, 6%, 94%);
   font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
   min-height: 100vh; /* ensures full viewport coverage */
 }
