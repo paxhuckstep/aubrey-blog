@@ -1,14 +1,14 @@
 import { useState } from "react";
 import "./App.css";
 import Header from "./components/Header/Header";
-import BlogsPreview from "./components/BlogsPreview/BlogsPreview";
+import BlogsPreviews from "./components/BlogsPreviews/BlogsPreviews";
 import { blogsData } from "./constants";
 
 function App() {
   return (
     <div className="app">
       <Header />
-      <BlogsPreview blogsData={blogsData} />
+      <BlogsPreviews blogsData={blogsData} />
     </div>
   );
 }
