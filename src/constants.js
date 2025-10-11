@@ -11,6 +11,8 @@ So here I am, choosing to be seen. Not just the polished parts, but the good, th
 Whatever we go through, we can grow through. We can be emblems of hope for each other, sparks of light reminding one another of the glow within. So with that, I invite you to step onto the path with me. Life’s a hike, and together we’ll walk into the great divine.`;
 
 export const blogsData = [
-    {title: "Blog Draft: Mount Kainoa – Stepping Onto the Path", blogText: blog_one_text},
-]
-
+  {
+    title: "Blog Draft: Mount Kainoa – Stepping Onto the Path",
+    blogText: blog_one_text,
+  },
+];
